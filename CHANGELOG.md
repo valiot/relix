@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## Unreleased
+
+- [CI] Copilot reviews pull requests in full again: they run on GitHub's runners. Refreshed `ex_doc` (0.40.4 → 0.40.5).
+
 ## 0.1.5 [2026-11-03]
 
 - [Bug Fix] `Relix.RPC.execute/1` maps a node-termination exit from `:erpc.call/5` to `:not_reachable` instead of crashing the caller.
